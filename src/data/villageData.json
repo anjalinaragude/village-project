@@ -72,21 +72,21 @@
         "position": "Ward Member 3",
         "contact": "+91 98765 43213", 
         "ward": "Western Ward",
-        "image": "/src/assets/ward-member-1.jpg"
+        "image": "/src/assets/sarpanch5.jpg"
       },
       {
         "name": "Kavita Desai",
         "position": "Ward Member 4",
         "contact": "+91 98765 43214",
         "ward": "Northern Ward",
-        "image": "/src/assets/ward-member-2.jpg"
+        "image": "/src/assets/sarpanch1.jpg"
       },
       {
         "name": "Suresh Jadhav",
         "position": "Ward Member 5",
         "contact": "+91 98765 43215",
         "ward": "Southern Ward",
-        "image": "/src/assets/ward-member-1.jpg"
+        "image": "/src/assets/sarpanch6.jpg"
       }
     ],
     "secretary": {
@@ -185,11 +185,41 @@
       "benefits": "₹220 per day wages",
       "application": "Register at Panchayat Office",
       "documents": ["Aadhaar Card", "Bank Passbook", "Passport Photo"]
-    }
+    }, {
+    "name": "PM-KISAN",
+    "description": "Income support of ₹6,000 per year to small and marginal farmers",
+    "eligibility": "Small and marginal farmers with up to 2 hectares of land",
+    "benefits": "₹6,000 per year in three equal installments",
+    "application": "Apply online at PM-KISAN portal or through Common Service Centers (CSCs)",
+    "documents": ["Aadhaar Card", "Land Ownership Documents", "Bank Account Details"]
+  }, {
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "description": "Provides free LPG connections to women from BPL households",
+    "eligibility": "Women belonging to Below Poverty Line (BPL) families",
+    "benefits": "Free LPG connection with financial assistance for the first refill and stove",
+    "application": "Apply at nearest LPG distributor with required documents",
+    "documents": ["Aadhaar Card", "BPL Ration Card", "Bank Account Details", "Passport Photo"]
+  },
+  {
+    "name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+    "description": "Housing for all rural poor by providing financial assistance",
+    "eligibility": "Homeless or living in kutcha houses as per SECC 2011",
+    "benefits": "Financial assistance up to ₹1.2 lakh for house construction",
+    "application": "Apply through Gram Panchayat or PMAY-G portal",
+    "documents": ["Aadhaar Card", "Job Card (if available)", "Bank Account Details"]
+  },
+  {
+    "name": "Sukanya Samriddhi Yojana",
+    "description": "Savings scheme for girl child to meet future education and marriage expenses",
+    "eligibility": "Parents or legal guardians of a girl child below 10 years",
+    "benefits": "High interest rate, tax benefits under 80C, and maturity at 21 years",
+    "application": "Open account at post office or authorized bank branch",
+    "documents": ["Girl’s Birth Certificate", "Aadhaar Card of guardian", "Address Proof"]
+  }
   ],
   "developmentWorks": [
     {
-      "title": "Village Road Construction",
+      "title": "Village Road Constructiosn",
       "status": "Completed",
       "budget": "₹25,00,000",
       "startDate": "2024-01-15",
